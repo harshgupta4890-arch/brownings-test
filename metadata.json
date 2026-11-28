@@ -1,0 +1,6 @@
+{
+  "name": "Brownings – Artisanal Bakery & Patisserie",
+  "description": "Brownings interactive bakery e-commerce platform and Product R&D Lab in Ariadaha, Kolkata. A Little Sweetness, A Lot of Love.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
